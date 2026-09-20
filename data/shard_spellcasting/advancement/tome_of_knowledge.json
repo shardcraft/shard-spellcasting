@@ -5,7 +5,9 @@
       "id": "minecraft:enchanted_book",
       "components": {
         "minecraft:custom_model_data": {
-          "floats": [6120027]
+          "floats": [
+            6120027
+          ]
         }
       }
     },
@@ -21,15 +23,19 @@
       "trigger": "minecraft:player_hurt_entity",
       "conditions": {
         "player": {
-          "equipment": {
-            "mainhand": {
-              "items": "minecraft:air"
-            },
-            "offhand": {
-              "items": "minecraft:enchanted_book",
-              "components": {
-                "minecraft:custom_data": {
-                  "shard_id": "tome_of_knowledge"
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "equipment": {
+              "mainhand": {
+                "items": "minecraft:air"
+              },
+              "offhand": {
+                "items": "minecraft:enchanted_book",
+                "components": {
+                  "minecraft:custom_data": {
+                    "shard_id": "tome_of_knowledge"
+                  }
                 }
               }
             }
